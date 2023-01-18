@@ -1,6 +1,12 @@
 # Documentation
 
 ## SSH env 
+### générer une clé SSH
+
+ouvrir un invité de command
+```bash 
+ssh-keygen -t rsa 
+```
 
 ## Git command
 
