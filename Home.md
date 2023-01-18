@@ -12,6 +12,6 @@ ssh-keygen -t rsa
 
 Windows -> https://git-scm.com/download/win
 
-* Dans R Project -> File -> new Project
+* Dans R Project -> File -> new Project -> version Control -> Git
 * source Location : git@github.com:p2m2/oligopeptides_matching.git
 
