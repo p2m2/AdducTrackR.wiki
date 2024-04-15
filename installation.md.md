@@ -1,7 +1,7 @@
 ## SSH env 
-### générer une clé SSH
+### Generating an SSH key
 
-ouvrir un invité de command
+Open a command prompt
 ```bash 
 ssh-keygen -t rsa 
 ```
@@ -9,7 +9,7 @@ ssh-keygen -t rsa
 ## Git command
 
 Windows -> https://git-scm.com/download/win
+* In R Project -> File -> New Project -> Version Control -> Git
+* Source Location: [git@github.com](mailto:git@github.com):p2m2/oligopeptides_matching.git
 
-* Dans R Project -> File -> new Project -> version Control -> Git
-* source Location : git@github.com:p2m2/oligopeptides_matching.git
 
